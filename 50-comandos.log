@@ -1,0 +1,24 @@
+    1  git config --global user.name "Madelaine Benitez Daporta"
+    2  git config --global user.email "madelainebenitezdaporta@gmail.com"
+    3  cd Modulo4
+    4  pwd
+    5  cd OneDrive
+    6  cd Escritorio
+    7  cd Modulo4
+    8  pwd
+    9  git clone https://github.com/madelainebenitezdaporta-create/mi-primer-repositorio.git
+   10  git add Imagen1
+   11  pwd
+   12  cd mi-primer-repositorio
+   13  pwd
+   14  git add Imagen1
+   15  git add Imagen1.png
+   16  git commint -m "pinturas sobre cobre con relieve"
+   17  git commit -m "pinturas sobre cobre con relieve"
+   18  git push
+   19  pwd
+   20  cd ..
+   21  wc -w El-arriero.txt
+   22  grep -o "vaquitas" El-arriero.text | wc -l
+   23  grep -o "vaquitas" El-arriero.txt| wc -l
+   24  history 50 > 50-comandos.log
